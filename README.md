@@ -1,1 +1,1 @@
-# AA Fermata - Fermata Auto Alternative for iOS 17 and Higher
+# AA Fermata - Fermata Auto Alternative for Android 17 and Higher
